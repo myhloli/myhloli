@@ -15,6 +15,9 @@ Turn PDFs and Office documents into Markdown and structured data for downstream 
 **[DocVortex](https://github.com/myhloli/DocVortex)**  
 Parse native documents into a common structure, then export to the formats you need.
 
+**[Codex Commander](https://github.com/myhloli/agy-codex-commander)**  
+An Antigravity plugin that lets Gemini plan changes, delegate implementation to local Codex workers, and review the results.
+
 ## Supporting tools
 
 - **[mineru-vl-utils](https://github.com/opendatalab/mineru-vl-utils)** — A Python toolkit for working with the MinerU vision-language model.
